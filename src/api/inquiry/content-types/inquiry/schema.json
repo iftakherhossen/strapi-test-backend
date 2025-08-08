@@ -1,0 +1,50 @@
+{
+  "kind": "collectionType",
+  "collectionName": "inquiries",
+  "info": {
+    "singularName": "inquiry",
+    "pluralName": "inquiries",
+    "displayName": "TripInquiry"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "full_name": {
+      "type": "string",
+      "required": true
+    },
+    "email_address": {
+      "type": "email",
+      "required": true
+    },
+    "phone_number": {
+      "type": "string"
+    },
+    "destination": {
+      "type": "string",
+      "required": true
+    },
+    "travel_date_start": {
+      "type": "date",
+      "required": true
+    },
+    "travel_date_end": {
+      "type": "date",
+      "required": true
+    },
+    "travelers": {
+      "type": "integer",
+      "required": true,
+      "min": 1
+    },
+    "estimated_budget": {
+      "type": "string",
+      "required": false
+    },
+    "notes": {
+      "type": "text"
+    }
+  }
+}
